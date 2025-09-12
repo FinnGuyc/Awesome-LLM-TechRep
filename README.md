@@ -22,6 +22,8 @@ Qwen2.5-1M: https://arxiv.org/abs/2501.15383
 
 Qwen2.5-VL: https://arxiv.org/abs/2502.13923
 
+Qwen3: https://arxiv.org/abs/2505.09388
+
 QwQ: https://qwenlm.github.io/blog/qwq-32b-preview/
 
 QvQ: https://qwenlm.github.io/blog/qvq-72b-preview/
