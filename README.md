@@ -1,3 +1,5 @@
+
+
 # Awesome-LLM-TechRep
 A curated collection of technical reports related to TOP large language models. Hope it helps!
 
@@ -212,7 +214,7 @@ MiniCPM3: https://huggingface.co/openbmb/MiniCPM3-4B
 MiniCPM4: https://arxiv.org/abs/2506.07900
 
 ## Baichuan
-Baichuan-Omin: https://arxiv.org/abs/2410.08565
+Baichuan-Omni: https://arxiv.org/abs/2410.08565
 
 Baichuan-Omni-1.5: https://arxiv.org/abs/2501.15368
 
@@ -228,4 +230,3 @@ Yi: https://arxiv.org/abs/2403.04652
 Yi-Coder: https://01-ai.github.io/blog.html?post=en/2024-09-05-A-Small-but-Mighty-LLM-for-Code.md
 
 Yi-Lightning: https://arxiv.org/abs/2412.01253
-
